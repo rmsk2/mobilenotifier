@@ -5,14 +5,14 @@ metadata:
   name: backend-config
 data:
   DB_PATH: "/opt/data/notifier.db"
-  SWAGGER_URL: "https://debasus/notifier/api/swagger/doc.json"
+  SWAGGER_URL: "https://debasus.fritz.box/notifier/api/swagger/doc.json"
   MN_CLIENT_TZ: "Europe/Berlin"
   MN_MAIL_SERVER: "mail.gmx.net"
   MN_MAIL_SERVER_PORT: "587"
   MN_MAIL_SUBJECT: "Erinnerung MobileNotifier"
-  MN_LOCAL_SENDER_URL: "https://raspberrypi:4443/localsender/send"
+  MN_LOCAL_SENDER_URL: "https://raspberrypi.fritz.box:4443/localsender/send"
   MN_ADDITIONAL_ROOTS: "/opt/config/root.pem"
-  MN_MQTT_BROKER_URL: "mqtts://debasus:8883"
+  MN_MQTT_BROKER_URL: "mqtts://debasus.fritz.box:8883"
   MN_MQTT_CLIENT_ID: "MobilenotifierProd"
   MN_MQTT_USER: "mqtt"
   MN_MQTT_SESSION_EXPIRY: "60"
@@ -187,8 +187,6 @@ spec:
     - debasus.fritz.box
     - debasus2
     - debasus2.fritz.box
-    - desktop1
-    - desktop1.fritz.box
     secretName: notifier-tls
   rules:
   - http:
